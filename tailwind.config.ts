@@ -11,11 +11,10 @@ const config: Config = {
     extend: {
       colors: {
         obsidian: "#09090b",
-        surface: "#121215",
+        panel: "#111114",
         accent: {
-          DEFAULT: "#2dd4bf", // Teal 400
+          DEFAULT: "#2dd4bf",
           muted: "rgba(45, 212, 191, 0.12)",
-          glow: "rgba(45, 212, 191, 0.25)",
         },
       },
       fontFamily: {
@@ -23,7 +22,7 @@ const config: Config = {
         serif: ["var(--font-serif)", "Georgia", "serif"],
       },
       transitionTimingFunction: {
-        "out-expo": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "studio-ease": "cubic-bezier(0.22, 1, 0.36, 1)",
       },
     },
   },

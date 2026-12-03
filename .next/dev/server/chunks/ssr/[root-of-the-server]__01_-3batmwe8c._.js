@@ -77,15 +77,15 @@ var __TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$i
 ;
 ;
 const metadata = {
-    title: "Meridian AI — Strategic Artificial Intelligence Consultancy",
-    description: "Partner konsultasi AI untuk merancang arsitektur kecerdasan buatan, sistem RAG enterprise, dan otomatisasi cerdas yang terukur serta aman."
+    title: "Meridian AI — Strategic AI Consultancy & Engineering",
+    description: "Konsultasi strategi kecerdasan buatan, sistem RAG enterprise, dan otomatisasi proses cerdas dengan pendekatan arsitektural yang terukur."
 };
 function RootLayout({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("html", {
         lang: "id",
         className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$inter_c15e96cb$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].variable} ${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_serif_631c3c9e$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].variable} dark`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
-            className: "font-sans antialiased bg-[#09090b] text-zinc-100 selection:bg-teal-400/20 selection:text-teal-300",
+            className: "font-sans antialiased bg-[#09090b] text-zinc-100",
             children: children
         }, void 0, false, {
             fileName: "[project]/src/app/layout.tsx",

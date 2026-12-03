@@ -17,9 +17,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Meridian AI — Strategic Artificial Intelligence Consultancy",
+  title: "Meridian AI — Strategic AI Consultancy & Engineering",
   description:
-    "Partner konsultasi AI untuk merancang arsitektur kecerdasan buatan, sistem RAG enterprise, dan otomatisasi cerdas yang terukur serta aman.",
+    "Konsultasi strategi kecerdasan buatan, sistem RAG enterprise, dan otomatisasi proses cerdas dengan pendekatan arsitektural yang terukur.",
 };
 
 export default function RootLayout({
@@ -29,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={`${inter.variable} ${instrumentSerif.variable} dark`}>
-      <body className="font-sans antialiased bg-[#09090b] text-zinc-100 selection:bg-teal-400/20 selection:text-teal-300">
+      <body className="font-sans antialiased bg-[#09090b] text-zinc-100">
         {children}
       </body>
     </html>
