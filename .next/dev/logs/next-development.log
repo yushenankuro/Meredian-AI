@@ -1,0 +1,26 @@
+{"timestamp":"00:00:25.297","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:28.518","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:32.394","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:09:30.020","source":"Server","level":"LOG","message":"✓ Compiled in 4.7s"}
+{"timestamp":"00:09:38.592","source":"Server","level":"LOG","message":"✓ Compiled in 969ms"}
+{"timestamp":"00:09:49.207","source":"Server","level":"LOG","message":"✓ Compiled in 639ms"}
+{"timestamp":"00:09:55.987","source":"Server","level":"LOG","message":"✓ Compiled in 917ms"}
+{"timestamp":"00:09:56.008","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:09:58.265","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:10:08.508","source":"Server","level":"LOG","message":"✓ Compiled in 965ms"}
+{"timestamp":"00:10:08.564","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:10:09.883","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:23:18.924","source":"Server","level":"LOG","message":"✓ Compiled in 739ms"}
+{"timestamp":"00:23:34.137","source":"Server","level":"LOG","message":"✓ Compiled in 938ms"}
+{"timestamp":"00:23:50.008","source":"Server","level":"LOG","message":"✓ Compiled in 4.6s"}
+{"timestamp":"00:24:03.184","source":"Server","level":"LOG","message":"✓ Compiled in 995ms"}
+{"timestamp":"00:24:03.223","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:24:04.607","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"01:51:32.817","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"04:57:41.149","source":"Server","level":"LOG","message":"✓ Compiled in 1288ms"}
+{"timestamp":"04:57:51.295","source":"Server","level":"LOG","message":"✓ Compiled in 804ms"}
+{"timestamp":"04:57:51.318","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"04:57:53.616","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"04:58:25.189","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"05:06:45.821","source":"Server","level":"LOG","message":"✓ Compiled in 501ms"}
+{"timestamp":"06:56:06.207","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
